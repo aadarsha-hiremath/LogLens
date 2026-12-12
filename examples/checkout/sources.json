@@ -1,0 +1,15 @@
+[
+  {
+    "alias": "api", "path": "api.jsonl",
+    "format": {
+      "adapter": "jsonl", "version": 1, "fixed_offset": null, "request_namespace": "checkout",
+      "fields": {"timestamp": "ts", "severity": "level", "component": "service", "message": "msg",
+                 "trace_id": "trace_id", "request_id": "request_id"}
+    }
+  },
+  {
+    "alias": "gateway", "path": "gateway.log",
+    "format": {"adapter": "delimited-text", "version": 1, "fields": null, "fixed_offset": null,
+               "request_namespace": "checkout"}
+  }
+]

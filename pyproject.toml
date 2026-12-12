@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loglens"
+version = "0.1.0"
+description = "Local incident investigation and evidence handoff"
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[project.optional-dependencies]
+desktop = ["PySide6-Essentials==6.12.1"]
+
+[project.scripts]
+loglens = "loglens.cli:main"
+
+[project.gui-scripts]
+loglens-desktop = "loglens.desktop.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"loglens.desktop" = ["fonts/*.ttf", "fonts/*.txt"]
+
+[tool.uv]
+build-constraint-dependencies = ["setuptools==84.2.1"]
