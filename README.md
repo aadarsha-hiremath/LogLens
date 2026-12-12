@@ -132,4 +132,3 @@ Original LogLens material is offered under the [MIT License](LICENSE). The bundl
 
 Use [GitHub Issues](https://github.com/aadarsha-hiremath/LogLens/issues) for bugs with synthetic examples. Follow the [security policy](SECURITY.md) for private reporting. Maintenance is best-effort.
 
-AI assistance contributed to the implementation, synthetic fixtures, documentation, and verification tools.
